@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Post</title>
+    <link rel="stylesheet" href="/edit.css">
+</head>
+<body>
+    <h2>Edit your Post</h2>
+    <form action="/posts/<%= post.id %>/edit" method="post">
+        
+        <label for="username">Enter Username :</label>
+        <input type="text" name="username" id="username" value="<%= post.username %>" /> <br><br>
+
+        <label for="title">Enter Title :</label>
+        <input type="text" name="title" id="title" value="<%= post.title %>" /> <br><br>
+
+        <label for="content">Enter your content :</label>
+        <textarea name="content" id="content"><%= post.content %></textarea> <br><br>
+
+        <button type="submit">Update Post</button>
+    </form>
+    <br>
+    <a href="/posts/<%= post.id %>">Back to Post</a>
+</body>
+</html>

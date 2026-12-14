@@ -1,0 +1,13 @@
+.ticket-num {
+    font-size: 24px;
+    font-weight: bold;
+    color: #fafafa;
+     border: 2px solid #fafafa;
+      
+}
+body {
+ Padding-top: 10px;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #2970f4, #2a5298);
+  min-height: 100vh;
+}

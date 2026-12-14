@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload New Post</title>
+
+    <link rel="stylesheet" href="/uploadForm.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2>📤 Upload New Post</h2>
+        <form action="/posts" method="POST" enctype="multipart/form-data">
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" required>
+            </div>
+
+            <div class="form-group">
+                <label for="Subject">Subject</label>
+                <input type="text" id="Subject" name="Subject" required>
+            </div>
+
+            <div class="form-group">
+                <label for="Semester">Semester</label>
+                <input type="text" id="Semester" name="Semester" required>
+            </div>
+
+            <div class="form-group">
+                <label for="Year">Year</label>
+                <input type="text" id="Year" name="Year" required>
+            </div>
+
+            <div class="form-group">
+                <label for="Branch">Branch</label>
+                <input type="text" id="Branch" name="Branch" required>
+            </div>
+
+            <div class="form-group">
+                <label for="Description">Description</label>
+                <textarea id="Description" name="Description" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="pdf">PDF File</label>
+                <input type="file" id="pdf" name="pdf" accept=".pdf" required>
+                <p class="file-info">📎 Only PDF files are allowed</p>
+            </div>
+
+            <button type="submit">Upload Post</button>
+        </form>
+        <a href="/posts" class="back-link">← Back to Posts</a>
+    </div>
+</body>
+</html>

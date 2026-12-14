@@ -1,0 +1,73 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f0f0;
+    padding: 30px 20px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 30px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 12px;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.post {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 22px 26px;
+    margin-bottom: 18px;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    border-left: 4px solid #333;
+    transition: box-shadow 0.2s;
+}
+
+.post:hover {
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.13);
+}
+
+.username {
+    font-size: 0.9rem;
+    color: #888;
+    font-weight: 600;
+    margin-bottom: 6px;
+    text-transform: lowercase;
+}
+
+.title {
+    font-size: 1.15rem;
+    color: #222;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.content {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.7;
+}
+a{
+    display: block;
+    text-align: center;
+    margin-top: 30px;
+    font-size: 1rem;
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}

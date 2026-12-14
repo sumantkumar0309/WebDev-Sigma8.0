@@ -1,0 +1,11 @@
+.comment {  
+    border: 1px solid #ccc;  
+    margin : 20px;
+    padding: 10px;  
+    margin-bottom: 10px;  
+    border-radius: 5px;  
+    background-color: #0951eb;  
+    color: white;
+    font-weight: bold;
+
+}

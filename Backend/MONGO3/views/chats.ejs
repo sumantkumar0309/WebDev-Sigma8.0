@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chats</title>
+    <link rel="stylesheet" href="chats.css">
+</head>
+
+<body>
+    <div class="header">
+        <h1>All Chats</h1>
+        <a href="/chats/new" class="btn-new">+ New Chat</a>
+    </div>
+    
+    <% if (chats.length===0) { %>
+        <div class="empty-state">
+            <p>No chats found in database.</p>
+            <a href="/chats/new" class="btn-new">Create First Chat</a>
+        </div>
+        <% } else { %>
+            <div class="chat-list">
+                <% chats.forEach((chat)=> { %>
+                    <div class="chat-card">
+                        <div class="meta"><strong>From:</strong>
+                            <%= chat.from %>
+                        </div>
+                        <div class="meta"><strong>To:</strong>
+                            <%= chat.to %>
+                        </div>
+                        <div class="msg">
+                            <%= chat.msg %>
+                        </div>
+                        <div class="date">
+                            <%= new Date(chat.created_at).toLocaleString() %>
+                        </div>
+                        <div class="card-actions">
+                            <a href="/chats/<%= chat._id %>/edit" class="btn-edit">Edit</a>
+                            <form action="/chats/<%= chat._id %>/delete" method="POST" class="delete-form">
+                                <button type="submit" class="btn-delete" onclick="return confirm('Delete this chat?')">Delete</button>
+                            </form>
+                            <form action="/chats/<%= chat._id %>" method="GET" >
+                                <button>Show</button>
+                            </form>
+                        </div>
+                    </div>
+                    <% }) %>
+            </div>
+            <% } %>
+</body>
+
+</html>

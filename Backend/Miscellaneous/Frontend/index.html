@@ -1,0 +1,25 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GET and POST request</title>
+
+ </head>
+ <body>
+    <h2>GET Request Form</h2>
+    <form action="http://localhost:8080/register">
+        <input type="text" name="username" placeholder="Username">
+        <input type="password" name="password" placeholder="Password">
+        <button type="submit">Register</button>
+
+    </form>
+
+    <hr>
+    <h2>POST Request Form</h2>
+    <form action="http://localhost:8080/register" method="POST">
+        <input type="text" name="username" placeholder="Username">
+        <input type="password" name="password" placeholder="Password">
+        <button type="submit">Register</button>
+</body>
+ </html>   

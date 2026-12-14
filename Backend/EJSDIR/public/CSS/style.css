@@ -1,0 +1,18 @@
+ body{
+    background-color: pink;
+
+ }
+button{
+    padding : 10px;
+    font-size : 20px;
+    background-color : lightgreen;
+    border : none;
+    border-radius : 5px;
+    cursor : pointer;
+ }
+ img{
+    height : 150px;
+    width : 100px;  
+    border-radius: 10%;  
+    border: solid 2px black ;          
+ }

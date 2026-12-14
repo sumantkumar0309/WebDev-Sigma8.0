@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Details</title>
+    <link rel="stylesheet" href="/chats.css">
+</head>
+<body>
+    <div class="container">
+        <div class="chat-card">
+            <div class="meta"><strong>From:</strong> <%= chat.from %></div>
+            <div class="meta"><strong>To:</strong> <%= chat.to %></div>
+            <div class="msg"><%= chat.msg %></div>
+            <div class="date"><%= new Date(chat.created_at).toLocaleString() %></div>
+            <div class="card-actions">
+                <a href="/chats/<%= chat._id %>/edit" class="btn-edit">Edit</a>
+                <a href="/chats" class="btn-secondary">Back to Chats</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

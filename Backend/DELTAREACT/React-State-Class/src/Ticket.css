@@ -1,0 +1,14 @@
+.ticket{
+    display: inline-block;
+    padding: 20px 40px;
+    border: 2px solid #fafafa;
+    border-radius: 15px;
+    background: #0c8cf4;
+    color: #333;
+    font-size: 2rem;
+    font-weight: bold;
+    letter-spacing: 10px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(141, 182, 228, 0.3);
+    margin: 20px;
+}

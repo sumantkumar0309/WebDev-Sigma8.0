@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", Georgia, serif;
+    background: #f2f0eb;
+    color: #1f1f1f;
+    min-height: 100vh;
+    padding: 32px 16px;
+}
+
+.form-container {
+    max-width: 620px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 1px solid #bfb8ab;
+    border-radius: 4px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    padding: 28px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 1.85rem;
+    font-weight: 700;
+    color: #2d2a26;
+    margin-bottom: 22px;
+    letter-spacing: 0.3px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #2b2a28;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="number"],
+textarea,
+input[type="file"] {
+    width: 100%;
+    font: inherit;
+    border: 1px solid #9e9687;
+    background: #fffefb;
+    color: #252525;
+    border-radius: 2px;
+    padding: 10px 11px;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+textarea:focus,
+input[type="file"]:focus {
+    outline: 2px solid #b08d57;
+    outline-offset: 1px;
+    border-color: #8c6e45;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 110px;
+    line-height: 1.45;
+}
+
+input[type="file"] {
+    padding: 8px;
+}
+
+.file-info {
+    margin-top: 5px;
+    font-size: 0.88rem;
+    color: #5c5952;
+}
+
+button {
+    width: 100%;
+    border: 1px solid #6f5733;
+    background: #7f6340;
+    color: #ffffff;
+    font: inherit;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    padding: 11px 12px;
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #6e5536;
+}
+
+button:active {
+    background: #5f492f;
+}
+
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 16px;
+    font-weight: 700;
+    color: #4b3a22;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .form-container {
+        padding: 20px 16px;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+}

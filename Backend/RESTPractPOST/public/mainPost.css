@@ -1,0 +1,230 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+    padding: 20px;
+    max-width: 980px;
+    margin: 0 auto;
+}
+.button-group {
+            margin-top: 15px;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            padding: 8px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s;
+            font-weight: 600;
+            line-height: 1.2;
+        }
+        
+        .btn-download {
+            background: #27ae60;
+            color: white;
+        }
+        
+        .btn-download:hover {
+            background: #229954;
+            transform: translateY(-2px);
+        }
+        
+        .btn-delete {
+            background: #e74c3c;
+            color: white;
+        }
+        
+        .btn-delete:hover {
+            background: #c0392b;
+        }
+        
+        .btn-upload {
+            background: #3498db;
+            color: white;
+            padding: 12px 20px;
+            font-size: 1rem;
+            margin-bottom: 20px;
+        }
+        
+        .btn-upload:hover {
+            background: #2980b9;
+        }
+        
+        .no-file {
+            color: #95a5a6;
+            font-size: 0.9rem;
+            font-style: italic;
+        }
+        
+        .upload-section {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.post {
+    background: white;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    border-left: 5px solid #3498db;
+}
+
+.post + .post {
+    margin-top: 18px;
+}
+
+.post:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    transform: translateY(-5px);
+}
+
+.post .username {
+    color: #3498db;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+    display: inline-block;
+    background: #ecf0f1;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.post .Subject {
+    color: #2c3e50;
+    font-size: 1.4rem;
+    margin: 15px 0 10px 0;
+    font-weight: 700;
+}
+
+.post .Year,
+.post .Semester,
+.post .Branch {
+    color: #7f8c8d;
+    font-size: 0.95rem;
+    margin: 5px 0;
+    display: inline-block;
+    margin-right: 20px;
+    font-weight: 500;
+}
+
+.post .Year::before {
+    content: "📅 ";
+}
+
+.post .Semester::before {
+    content: "📘 ";
+}
+
+.post .Branch::before {
+    content: "🏢 ";
+}
+
+.post .Description {
+    color: #34495e;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 15px 0;
+    padding: 12px;
+    background: #f8f9fa;
+    border-radius: 5px;
+    border-left: 3px solid #3498db;
+}
+
+.post .File {
+    color: #27ae60;
+    font-size: 0.95rem;
+    margin-top: 12px;
+    font-weight: 500;
+}
+
+.post .File a {
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    h2 {
+        font-size: 1.8rem;
+    }
+    
+    .post {
+        padding: 15px;
+        margin-bottom: 15px;
+    }
+    
+    .post .Subject {
+        font-size: 1.2rem;
+    }
+    
+    .post .Year,
+    .post .Semester,
+    .post .Branch {
+        margin-right: 10px;
+    }
+
+    .btn-upload {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+    }
+    
+    .post {
+        padding: 12px;
+        border-left-width: 3px;
+    }
+    
+    .post .Subject {
+        font-size: 1.1rem;
+    }
+    
+    .post .Year,
+    .post .Semester,
+    .post .Branch {
+        display: block;
+        margin: 8px 0;
+    }
+
+    .button-group {
+        width: 100%;
+    }
+
+    .btn,
+    .btn-delete,
+    .btn-download {
+        width: 100%;
+        text-align: center;
+    }
+}
